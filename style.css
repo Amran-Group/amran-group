@@ -1,855 +1,308 @@
 
 /* ==============================
-   AMRAN ENGINEERING WEBSITE
-   DARK ARCHITECTURAL DESIGN
+   AMRAN WEBSITE JAVASCRIPT
+   LANGUAGE + MOBILE NAVIGATION
 ================================ */
 
-:root {
-    --background: #111310;
-    --background-light: #191c17;
-    --card: #1d201a;
-    --gold: #b69a70;
-    --gold-light: #d0b48a;
-    --white: #f1f0eb;
-    --text: #aaa99f;
-    --border: #34362f;
-}
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 90px;
-}
-
-body {
-    background: var(--background);
-    color: var(--white);
-    font-family: "DM Sans", sans-serif;
-    line-height: 1.7;
-}
-
-a {
-    text-decoration: none;
-    color: inherit;
-}
-
-button {
-    font: inherit;
-}
-
-.container {
-    width: min(1180px, 90%);
-    margin: auto;
-}
-
-.section {
-    padding: 110px 0;
-}
-
-
-/* HEADER */
-
-.header {
-    height: 88px;
-    position: sticky;
-    top: 0;
-    z-index: 1000;
-    background: rgba(17, 19, 16, 0.96);
-    border-bottom: 1px solid var(--border);
-    backdrop-filter: blur(12px);
-}
-
-.nav-container {
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-}
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-}
-
-.logo-mark {
-    width: 43px;
-    height: 43px;
-    display: grid;
-    place-items: center;
-    border: 1px solid var(--gold);
-    color: var(--gold);
-    font-family: "Playfair Display", serif;
-    font-size: 27px;
-}
-
-.logo-text {
-    display: flex;
-    flex-direction: column;
-    line-height: 1.3;
-}
-
-.logo-text strong {
-    font-size: 20px;
-    letter-spacing: 3px;
-}
-
-.logo-text small {
-    color: var(--gold);
-    font-size: 8px;
-    letter-spacing: 1.3px;
-}
-
-.navigation {
-    display: flex;
-    align-items: center;
-    gap: 30px;
-}
-
-.navigation > a {
-    color: #d1d0c9;
-    font-size: 12px;
-    transition: .3s;
-}
-
-.navigation > a:hover {
-    color: var(--gold);
-}
-
-.language-switcher {
-    display: flex;
-    gap: 5px;
-    border-left: 1px solid var(--border);
-    padding-left: 18px;
-}
-
-.lang-btn {
-    background: transparent;
-    border: 1px solid transparent;
-    color: var(--text);
-    padding: 6px 8px;
-    font-size: 10px;
-    cursor: pointer;
-}
-
-.lang-btn.active,
-.lang-btn:hover {
-    color: var(--gold);
-    border-color: var(--gold);
-}
-
-.menu-toggle {
-    display: none;
-    background: none;
-    border: none;
-    cursor: pointer;
-}
-
-.menu-toggle span {
-    display: block;
-    width: 25px;
-    height: 2px;
-    margin: 6px;
-    background: var(--gold);
-}
-
-
-/* HERO */
-
-.hero {
-    min-height: 690px;
-    height: calc(100vh - 88px);
-    max-height: 850px;
-    position: relative;
-    display: flex;
-    align-items: center;
-    background:
-        linear-gradient(90deg, rgba(10, 12, 10, .95), rgba(10, 12, 10, .5)),
-        url("https://images.unsplash.com/photo-1487958449943-2429e8be8625?auto=format&fit=crop&w=2000&q=85") center/cover;
-}
-
-.hero-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(0deg, rgba(17,19,16,.65), transparent 50%);
-}
-
-.hero-content {
-    position: relative;
-    z-index: 1;
-    padding-top: 50px;
-}
-
-.hero-label {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin-bottom: 25px;
-}
-
-.hero-label span {
-    width: 35px;
-    height: 1px;
-    background: var(--gold);
-}
-
-.hero-label p {
-    color: var(--gold);
-    font-size: 11px;
-    letter-spacing: 3px;
-}
-
-.hero h1 {
-    max-width: 850px;
-    font-family: "Playfair Display", serif;
-    font-size: clamp(45px, 6.5vw, 82px);
-    font-weight: 500;
-    line-height: 1.12;
-    margin-bottom: 25px;
-}
-
-.hero-description {
-    max-width: 540px;
-    color: #c0bfb7;
-    font-size: 15px;
-    line-height: 1.9;
-}
-
-.hero-buttons {
-    display: flex;
-    gap: 15px;
-    margin-top: 35px;
-}
-
-.btn {
-    display: inline-flex;
-    justify-content: center;
-    align-items: center;
-    min-height: 50px;
-    padding: 0 25px;
-    font-size: 11px;
-    letter-spacing: 1px;
-    transition: .3s;
-}
-
-.btn-primary {
-    background: var(--gold);
-    color: #171812;
-    border: 1px solid var(--gold);
-}
-
-.btn-primary:hover {
-    background: var(--gold-light);
-    border-color: var(--gold-light);
-}
-
-.btn-outline {
-    border: 1px solid #8b897d;
-    color: var(--white);
-}
-
-.btn-outline:hover {
-    border-color: var(--gold);
-    color: var(--gold);
-}
-
-.hero-bottom {
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: -145px;
-    display: flex;
-    justify-content: space-between;
-    color: #aaa99f;
-    font-size: 10px;
-    letter-spacing: 2px;
-}
-
-
-/* SECTION HEADINGS */
-
-.section-heading {
-    text-align: center;
-    margin-bottom: 55px;
-}
-
-.section-label {
-    color: var(--gold);
-    font-size: 10px;
-    letter-spacing: 3px;
-    display: block;
-    margin-bottom: 15px;
-}
-
-.section-heading h2,
-.about-heading h2,
-.contact-heading h2 {
-    font-family: "Playfair Display", serif;
-    font-size: clamp(34px, 4vw, 49px);
-    font-weight: 500;
-    line-height: 1.25;
-}
-
-.section-heading > p {
-    color: var(--text);
-    font-size: 13px;
-    margin-top: 15px;
-}
-
-
-/* ABOUT */
-
-.about {
-    background: var(--background-light);
-}
-
-.about-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 90px;
-    align-items: center;
-}
-
-.about-heading h2 {
-    font-size: clamp(35px, 4vw, 50px);
-}
-
-.about-content p {
-    color: var(--text);
-    font-size: 14px;
-    margin-bottom: 20px;
-}
-
-.text-link {
-    display: inline-block;
-    margin-top: 15px;
-    color: var(--gold);
-    font-size: 11px;
-    letter-spacing: 1.5px;
-}
-
-
-/* SERVICES */
-
-.services {
-    background: var(--background);
-}
-
-.services-grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 15px;
-}
-
-.service-card {
-    min-height: 260px;
-    padding: 30px;
-    background: var(--card);
-    border: 1px solid var(--border);
-    position: relative;
-    transition: .3s;
-}
-
-.service-card:hover {
-    border-color: var(--gold);
-    transform: translateY(-5px);
-}
-
-.service-number {
-    color: var(--gold);
-    font-size: 11px;
-    letter-spacing: 2px;
-}
-
-.service-icon {
-    color: var(--gold);
-    font-size: 33px;
-    margin: 25px 0 12px;
-}
-
-.service-card h3 {
-    font-family: "Playfair Display", serif;
-    font-size: 20px;
-    font-weight: 500;
-    margin-bottom: 10px;
-}
-
-.service-card p {
-    color: var(--text);
-    font-size: 12px;
-    line-height: 1.8;
-}
-
-
-/* VISION & MISSION */
-
-.vision {
-    background: var(--background-light);
-}
-
-.vision-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 75px;
-    align-items: stretch;
-}
-
-.vision-image {
-    min-height: 560px;
-    position: relative;
-    background:
-        linear-gradient(0deg, rgba(0,0,0,.6), transparent),
-        url("https://images.unsplash.com/photo-1511818966892-d7d671e672a2?auto=format&fit=crop&w=1200&q=85") center/cover;
-}
-
-.vision-image span {
-    position: absolute;
-    bottom: 25px;
-    left: 25px;
-    color: white;
-    font-size: 10px;
-    letter-spacing: 2px;
-}
-
-.vision-content {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-}
-
-.vision-item h2 {
-    font-family: "Playfair Display", serif;
-    font-size: 31px;
-    font-weight: 500;
-    margin-bottom: 15px;
-}
-
-.vision-item p {
-    color: var(--text);
-    font-size: 13px;
-    line-height: 2;
-}
-
-.vision-divider {
-    height: 1px;
-    background: var(--border);
-    margin: 40px 0;
-}
-
-
-/* PROJECTS */
-
-.projects {
-    background: var(--background);
-}
-
-.projects-grid {
-    display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: 25px;
-}
-
-.project-card {
-    background: var(--card);
-    border: 1px solid var(--border);
-    overflow: hidden;
-    transition: .3s;
-}
-
-.project-card:hover {
-    transform: translateY(-6px);
-    border-color: var(--gold);
-}
-
-.project-gallery {
-    display: grid;
-    height: 350px;
-    overflow: hidden;
-}
-
-.single-image {
-    grid-template-columns: 1fr;
-}
-
-.double-image {
-    grid-template-columns: 1fr 1fr;
-}
-
-.project-gallery img {
-    width: 100%;
-    height: 350px;
-    object-fit: cover;
-    display: block;
-    transition: transform .5s;
-}
-
-.project-card:hover .project-gallery img {
-    transform: scale(1.04);
-}
-
-.project-info {
-    padding: 25px;
-}
-
-.project-info span {
-    color: var(--gold);
-    font-size: 10px;
-    letter-spacing: 2px;
-}
-
-.project-info h3 {
-    font-family: "Playfair Display", serif;
-    font-size: 25px;
-    font-weight: 500;
-    margin: 10px 0 4px;
-}
-
-.project-info p {
-    color: var(--text);
-    font-size: 12px;
-}
-
-
-/* CONTACT */
-
-.contact {
-    background: var(--background-light);
-}
-
-.contact-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 90px;
-}
-
-.contact-heading h2 {
-    font-size: clamp(40px, 5vw, 60px);
-}
-
-.contact-heading > p {
-    color: var(--text);
-    font-size: 14px;
-    margin-top: 20px;
-    max-width: 400px;
-}
-
-.contact-details {
-    display: flex;
-    flex-direction: column;
-    gap: 28px;
-}
-
-.contact-item {
-    padding-bottom: 20px;
-    border-bottom: 1px solid var(--border);
-}
-
-.contact-item span {
-    display: block;
-    color: var(--gold);
-    font-size: 10px;
-    letter-spacing: 2px;
-    margin-bottom: 8px;
-}
-
-.contact-item a,
-.contact-item p {
-    color: var(--white);
-    font-size: 14px;
-    line-height: 1.9;
-}
-
-.contact-item a:hover {
-    color: var(--gold);
-}
-
-.contact-actions {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 12px;
-}
-
-
-/* FOOTER */
-
-.footer {
-    padding: 35px 0;
-    background: #0c0e0b;
-    border-top: 1px solid var(--border);
-}
-
-.footer-content {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 20px;
-}
-
-.footer-content > p,
-.copyright {
-    color: var(--text);
-    font-size: 10px;
-}
-
-.footer-logo .logo-mark {
-    width: 36px;
-    height: 36px;
-    font-size: 22px;
-}
-
-.footer-logo .logo-text strong {
-    font-size: 17px;
-}
-
-
-/* RTL LANGUAGES */
-
-html[dir="rtl"] body {
-    font-family: "DM Sans", sans-serif;
-}
-
-html[dir="rtl"] .hero-content,
-html[dir="rtl"] .about-content,
-html[dir="rtl"] .vision-content,
-html[dir="rtl"] .contact-details,
-html[dir="rtl"] .contact-heading {
-    text-align: right;
-}
-
-html[dir="rtl"] .hero-label {
-    flex-direction: row-reverse;
-}
-
-html[dir="rtl"] .hero-bottom {
-    flex-direction: row-reverse;
-}
-
-html[dir="rtl"] .about-grid,
-html[dir="rtl"] .vision-grid,
-html[dir="rtl"] .contact-grid {
-    direction: rtl;
-}
-
-html[dir="rtl"] .language-switcher {
-    border-left: none;
-    border-right: 1px solid var(--border);
-    padding-left: 0;
-    padding-right: 18px;
-}
-
-
-/* TABLET */
-
-@media (max-width: 950px) {
-
-    .navigation {
-        gap: 15px;
+const translations = {
+
+    en: {
+        navHome: "Home",
+        navAbout: "About",
+        navServices: "Services",
+        navProjects: "Projects",
+        navContact: "Contact",
+
+        heroLabel: "ENGINEERING EXCELLENCE",
+        heroTitle: "Engineering Excellence.<br>Architectural Vision.",
+        heroDescription: "We create meaningful spaces through innovative architecture, precise engineering and exceptional project execution.",
+        heroButton: "Explore Our Projects",
+        heroContact: "Contact Us",
+        heroLocation: "ERBIL — KURDISTAN, IRAQ",
+
+        aboutLabel: "WHO WE ARE",
+        aboutTitle: "Designing the future.<br>Building with purpose.",
+        aboutText: "AMRAN Consulting Office is an engineering and architectural consultancy specializing in architectural design, engineering solutions, project supervision and technical development.",
+        aboutText2: "We combine creativity, engineering precision and quality to transform ideas into practical and inspiring spaces. Our commitment is to deliver professional solutions that meet modern standards and client expectations.",
+        aboutLink: "DISCUSS YOUR PROJECT →",
+
+        servicesLabel: "WHAT WE DO",
+        servicesTitle: "Our Expertise",
+        servicesIntro: "Integrated engineering and architectural services designed around your vision.",
+
+        service1Title: "Architectural Design",
+        service1Text: "Creative architectural concepts, planning and detailed designs.",
+
+        service2Title: "Structural Design",
+        service2Text: "Safe, efficient and reliable structural engineering solutions.",
+
+        service3Title: "Electrical & Mechanical",
+        service3Text: "Integrated electrical and mechanical building systems.",
+
+        service4Title: "Engineering Supervision",
+        service4Text: "Professional site supervision and quality control.",
+
+        service5Title: "Project Management",
+        service5Text: "Coordinating project stages, resources and execution.",
+
+        service6Title: "Interior & Exterior Design",
+        service6Text: "Thoughtful interior and exterior spaces with distinctive character.",
+
+        visionLabel: "OUR VISION",
+        visionTitle: "Building a better tomorrow.",
+        visionText: "To become a leading engineering consultancy in Kurdistan Region and Iraq, recognized for innovative designs, professional expertise and international standards.",
+
+        missionLabel: "OUR MISSION",
+        missionTitle: "Turning ideas into reality.",
+        missionText: "To transform our clients' ideas into reality through creativity, sustainability, safety and engineering excellence.",
+
+        projectsLabel: "SELECTED WORK",
+        projectsTitle: "Our Projects",
+        projectsIntro: "Explore our engineering and architectural projects.",
+        starProject: "Star Towers",
+        sunProject: "Sun Tower",
+        projectType: "Architectural Project",
+
+        contactLabel: "GET IN TOUCH",
+        contactTitle: "Let's build<br>something great.",
+        contactIntro: "Have a project in mind? Contact our team and let's discuss your next project.",
+        contactPhone: "PHONE",
+        contactEmail: "EMAIL",
+        contactAddress: "ADDRESS",
+        whatsappButton: "WhatsApp Us",
+        mapButton: "Find Our Office",
+
+        footerText: "Engineering Excellence, Architectural Vision.",
+        rights: "All rights reserved."
+    },
+
+
+    ar: {
+        navHome: "الرئيسية",
+        navAbout: "من نحن",
+        navServices: "خدماتنا",
+        navProjects: "مشاريعنا",
+        navContact: "اتصل بنا",
+
+        heroLabel: "التميز الهندسي",
+        heroTitle: "التميز الهندسي.<br>الرؤية المعمارية.",
+        heroDescription: "نصمم مساحات مميزة من خلال العمارة المبتكرة والهندسة الدقيقة والتنفيذ الاحترافي للمشاريع.",
+        heroButton: "اكتشف مشاريعنا",
+        heroContact: "اتصل بنا",
+        heroLocation: "أربيل — إقليم كوردستان، العراق",
+
+        aboutLabel: "من نحن",
+        aboutTitle: "نصمم المستقبل.<br>ونبني بهدف.",
+        aboutText: "مكتب عمران الاستشاري هو مكتب هندسي ومعماري متخصص في التصميم المعماري والحلول الهندسية والإشراف على المشاريع والتطوير الفني.",
+        aboutText2: "نجمع بين الإبداع والدقة الهندسية والجودة لتحويل الأفكار إلى مساحات عملية وملهمة. نلتزم بتقديم حلول احترافية تلبي المعايير الحديثة وتوقعات العملاء.",
+        aboutLink: "ناقش مشروعك ←",
+
+        servicesLabel: "ماذا نقدم",
+        servicesTitle: "خبراتنا",
+        servicesIntro: "خدمات هندسية ومعمارية متكاملة مصممة لتحقيق رؤيتكم.",
+
+        service1Title: "التصميم المعماري",
+        service1Text: "أفكار معمارية إبداعية ومخططات وتصاميم تفصيلية.",
+
+        service2Title: "التصميم الإنشائي",
+        service2Text: "حلول هندسية إنشائية آمنة وفعالة وموثوقة.",
+
+        service3Title: "الكهرباء والميكانيك",
+        service3Text: "أنظمة كهربائية وميكانيكية متكاملة للمباني.",
+
+        service4Title: "الإشراف الهندسي",
+        service4Text: "الإشراف الاحترافي على المواقع ومراقبة الجودة.",
+
+        service5Title: "إدارة المشاريع",
+        service5Text: "تنسيق مراحل المشروع والموارد والتنفيذ.",
+
+        service6Title: "التصميم الداخلي والخارجي",
+        service6Text: "مساحات داخلية وخارجية مدروسة بطابع مميز.",
+
+        visionLabel: "رؤيتنا",
+        visionTitle: "نبني مستقبلاً أفضل.",
+        visionText: "أن نصبح مكتباً استشارياً هندسياً رائداً في إقليم كوردستان والعراق، معروفاً بالتصاميم المبتكرة والخبرة المهنية والمعايير الدولية.",
+
+        missionLabel: "رسالتنا",
+        missionTitle: "نحوّل الأفكار إلى واقع.",
+        missionText: "تحويل أفكار عملائنا إلى واقع من خلال الإبداع والاستدامة والسلامة والتميز الهندسي.",
+
+        projectsLabel: "أعمال مختارة",
+        projectsTitle: "مشاريعنا",
+        projectsIntro: "اكتشف مشاريعنا الهندسية والمعمارية.",
+        starProject: "أبراج ستار",
+        sunProject: "برج صن",
+        projectType: "مشروع معماري",
+
+        contactLabel: "تواصل معنا",
+        contactTitle: "لنبنِ<br>شيئاً مميزاً.",
+        contactIntro: "هل لديك مشروع؟ تواصل مع فريقنا لمناقشة مشروعك القادم.",
+        contactPhone: "الهاتف",
+        contactEmail: "البريد الإلكتروني",
+        contactAddress: "العنوان",
+        whatsappButton: "تواصل عبر واتساب",
+        mapButton: "موقع المكتب",
+
+        footerText: "التميز الهندسي، الرؤية المعمارية.",
+        rights: "جميع الحقوق محفوظة."
+    },
+
+
+    ku: {
+        navHome: "سەرەکی",
+        navAbout: "دەربارە",
+        navServices: "خزمەتگوزارییەکان",
+        navProjects: "پڕۆژەکان",
+        navContact: "پەیوەندی",
+
+        heroLabel: "باشترین لە ئەندازیاریدا",
+        heroTitle: "باشترین ئەندازیاری.<br>دیدگای تەلارسازی.",
+        heroDescription: "شوێنی مانادار دروست دەکەین لە ڕێگەی تەلارسازی داهێنەرانە و ئەندازیاری ورد و جێبەجێکردنی پیشەیی پڕۆژەکان.",
+        heroButton: "بینینی پڕۆژەکانمان",
+        heroContact: "پەیوەندیمان پێوە بکە",
+        heroLocation: "هەولێر — هەرێمی کوردستان، عێراق",
+
+        aboutLabel: "ئێمە کێین",
+        aboutTitle: "داهاتوو دادەڕێژین.<br>بە ئامانجەوە بنیاد دەنێین.",
+        aboutText: "نووسینگەی ڕاوێژکاری عیمران نووسینگەیەکی ئەندازیاری و تەلارسازییە کە پسپۆڕە لە دیزاینی تەلارسازی، چارەسەری ئەندازیاری، چاودێری پڕۆژە و پەرەپێدانی تەکنیکی.",
+        aboutText2: "داهێنان و وردبینی ئەندازیاری و کوالێتی یەکدەخەین بۆ گۆڕینی بیرۆکەکان بۆ شوێنی کرداری و سەرنجڕاکێش. پابەندین بە پێشکەشکردنی چارەسەری پیشەیی کە لەگەڵ ستانداردە نوێکان و چاوەڕوانی کڕیاران بگونجێت.",
+        aboutLink: "باسی پڕۆژەکەت بکە ←",
+
+        servicesLabel: "ئێمە چیمان پێشکەشە",
+        servicesTitle: "پسپۆڕییەکانمان",
+        servicesIntro: "خزمەتگوزاریی ئەندازیاری و تەلارسازیی تەواو بەپێی دیدگای ئێوە.",
+
+        service1Title: "دیزاینی تەلارسازی",
+        service1Text: "بیرۆکەی تەلارسازیی داهێنەرانە و پلان و دیزاینی ورد.",
+
+        service2Title: "دیزاینی پێکهاتەیی",
+        service2Text: "چارەسەری ئەندازیاریی پێکهاتەیی سەلامەت و کاریگەر.",
+
+        service3Title: "کارەبا و میکانیک",
+        service3Text: "سیستەمی کارەبایی و میکانیکیی یەکگرتوو بۆ بیناکان.",
+
+        service4Title: "چاودێری ئەندازیاری",
+        service4Text: "چاودێری پیشەیی لە شوێنی کار و کۆنترۆڵی کوالێتی.",
+
+        service5Title: "بەڕێوەبردنی پڕۆژە",
+        service5Text: "ڕێکخستنی قۆناغەکانی پڕۆژە و سەرچاوەکان و جێبەجێکردن.",
+
+        service6Title: "دیزاینی ناوەوە و دەرەوە",
+        service6Text: "شوێنی ناوەوە و دەرەوەی بیرلێکراوە بە شێوەیەکی تایبەت.",
+
+        visionLabel: "دیدگاکەمان",
+        visionTitle: "دروستکردنی داهاتوویەکی باشتر.",
+        visionText: "بوون بە نووسینگەیەکی ڕاوێژکاری ئەندازیاریی پێشەنگ لە هەرێمی کوردستان و عێراق، کە بە دیزاینی داهێنەرانە و شارەزایی پیشەیی و ستانداردی نێودەوڵەتی بناسرێت.",
+
+        missionLabel: "ئەرکمان",
+        missionTitle: "گۆڕینی بیرۆکە بۆ ڕاستی.",
+        missionText: "گۆڕینی بیرۆکەکانی کڕیارەکانمان بۆ ڕاستی لە ڕێگەی داهێنان و بەردەوامی و سەلامەتی و باشترین ئەندازیاری.",
+
+        projectsLabel: "هەڵبژاردەی کارەکانمان",
+        projectsTitle: "پڕۆژەکانمان",
+        projectsIntro: "پڕۆژە ئەندازیاری و تەلارسازییەکانمان ببینە.",
+        starProject: "ستار تاوەرز",
+        sunProject: "سان تاوەر",
+        projectType: "پڕۆژەی تەلارسازی",
+
+        contactLabel: "پەیوەندیمان پێوە بکە",
+        contactTitle: "با پێکەوە<br>شتێکی ناوازە بنیاد بنێین.",
+        contactIntro: "پڕۆژەیەکت لەبەرچاوە؟ پەیوەندی بە تیمەکەمانەوە بکە بۆ گفتوگۆ لەسەر پڕۆژەکەت.",
+        contactPhone: "تەلەفۆن",
+        contactEmail: "ئیمەیڵ",
+        contactAddress: "ناونیشان",
+        whatsappButton: "پەیوەندی لە واتساپ",
+        mapButton: "شوێنی نووسینگە",
+
+        footerText: "باشترین ئەندازیاری، دیدگای تەلارسازی.",
+        rights: "هەموو مافەکان پارێزراون."
     }
 
-    .about-grid,
-    .vision-grid,
-    .contact-grid {
-        gap: 40px;
-    }
-
-    .services-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .hero-bottom {
-        bottom: -110px;
-    }
-}
+};
 
 
-/* MOBILE */
+/* LANGUAGE SWITCHING */
 
-@media (max-width: 700px) {
+const languageButtons = document.querySelectorAll(".lang-btn");
 
-    .section {
-        padding: 75px 0;
-    }
+function changeLanguage(language) {
 
-    .header {
-        height: 75px;
-    }
+    const selectedLanguage = translations[language];
 
-    .logo-mark {
-        width: 38px;
-        height: 38px;
-    }
+    if (!selectedLanguage) return;
 
-    .logo-text strong {
-        font-size: 17px;
-    }
+    document.documentElement.lang = language;
+    document.documentElement.dir = language === "en" ? "ltr" : "rtl";
 
-    .logo-text small {
-        font-size: 7px;
-    }
+    document.querySelectorAll("[data-i]").forEach(element => {
 
-    .menu-toggle {
-        display: block;
-        z-index: 1002;
-    }
+        const key = element.getAttribute("data-i");
 
-    .navigation {
-        position: absolute;
-        top: 75px;
-        left: 0;
-        right: 0;
-        display: none;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-        padding: 15px 5% 25px;
-        background: #111310;
-        border-bottom: 1px solid var(--border);
-    }
+        if (selectedLanguage[key]) {
+            element.innerHTML = selectedLanguage[key];
+        }
 
-    .navigation.open {
-        display: flex;
-    }
+    });
 
-    .navigation > a {
-        padding: 13px 0;
-        border-bottom: 1px solid var(--border);
-    }
+    languageButtons.forEach(button => {
+        button.classList.toggle(
+            "active",
+            button.dataset.lang === language
+        );
+    });
 
-    .language-switcher {
-        border: none;
-        padding: 15px 0 0;
-    }
-
-    .hero {
-        min-height: 650px;
-        height: calc(100svh - 75px);
-        max-height: 780px;
-        background-position: 60% center;
-    }
-
-    .hero-content {
-        padding-top: 0;
-    }
-
-    .hero h1 {
-        font-size: clamp(39px, 10vw, 57px);
-    }
-
-    .hero-description {
-        font-size: 13px;
-    }
-
-    .hero-buttons {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-
-    .hero-buttons .btn {
-        width: 100%;
-        max-width: 270px;
-    }
-
-    .hero-bottom {
-        position: static;
-        margin-top: 65px;
-        font-size: 8px;
-        letter-spacing: 1px;
-        gap: 10px;
-    }
-
-    .about-grid,
-    .vision-grid,
-    .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-    }
-
-    .about-heading h2 {
-        font-size: 38px;
-    }
-
-    .services-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .service-card {
-        min-height: 225px;
-    }
-
-    .vision-image {
-        min-height: 330px;
-    }
-
-    .vision-item h2 {
-        font-size: 27px;
-    }
-
-    .projects-grid {
-        grid-template-columns: 1fr;
-        gap: 25px;
-    }
-
-    .project-gallery {
-        height: 260px;
-    }
-
-    .project-gallery img {
-        height: 260px;
-    }
-
-    .project-info {
-        padding: 20px;
-    }
-
-    .contact-actions {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .contact-actions .btn {
-        width: 100%;
-    }
-
-    .footer-content {
-        flex-direction: column;
-        text-align: center;
-    }
-
-    html[dir="rtl"] .hero-content {
-        text-align: right;
-    }
-
-    html[dir="rtl"] .hero-bottom {
-        flex-direction: row-reverse;
-    }
+    localStorage.setItem("amran-language", language);
 
 }
 
 
-/* SMALL PHONES */
+/* LANGUAGE BUTTON EVENTS */
 
-@media (max-width: 380px) {
+languageButtons.forEach(button => {
 
-    .hero h1 {
-        font-size: 36px;
-    }
+    button.addEventListener("click", () => {
+        changeLanguage(button.dataset.lang);
+    });
 
-    .hero-bottom {
-        font-size: 7px;
-    }
+});
 
-    .project-gallery,
-    .project-gallery img {
-        height: 220px;
-    }
 
-    .logo-text small {
-        letter-spacing: .7px;
-    }
+/* MOBILE MENU */
 
-}
+const menuToggle = document.getElementById("menuToggle");
+const navigation = document.getElementById("navigation");
+
+menuToggle.addEventListener("click", () => {
+
+    navigation.classList.toggle("open");
+
+    const isOpen = navigation.classList.contains("open");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+
+});
+
+
+/* CLOSE MENU AFTER CLICKING A LINK */
+
+document.querySelectorAll(".navigation > a").forEach(link => {
+
+    link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+    });
+
+});
+
+
+/* CURRENT YEAR */
+
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+
+
+/* LOAD SAVED LANGUAGE */
+
+const savedLanguage = localStorage.getItem("amran-language") || "en";
+
+changeLanguage(savedLanguage);
