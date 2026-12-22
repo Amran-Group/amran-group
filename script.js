@@ -1,233 +1,257 @@
 
 const translations = {
     en: {
-        navHome: "HOME",
-        navAbout: "ABOUT",
-        navServices: "SERVICES",
-        navProjects: "PROJECTS",
-        navContact: "CONTACT",
-        heroEyebrow: "AMRAN ENGINEERING CONSULTANCY",
-        heroTitle: 'Engineering <span>Excellence</span>, Architectural Vision.',
-        heroText: "We transform ideas into inspiring spaces through innovative architecture, precise engineering and professional project management.",
-        heroButton: "DISCUSS YOUR PROJECT",
-        aboutSmall: "WHO WE ARE",
-        aboutTitle: "About AMRAN",
-        aboutText1: "Amran Consulting Office is an engineering and consultancy firm specializing in architectural and engineering services, project supervision, design development and technical solutions.",
-        aboutText2: "We combine architectural creativity, engineering precision and quality execution, focusing on client satisfaction and delivering professional, practical solutions.",
-        aboutButton: "EXPLORE OUR SERVICES",
-        servicesSmall: "WHAT WE DO",
-        servicesTitle: "Our Services",
-        servicesIntro: "Integrated engineering solutions designed around your vision.",
-        service1Title: "Architectural Design",
-        service1Text: "Creative and functional architectural concepts, planning and building design.",
-        service2Title: "Structural Design",
-        service2Text: "Safe, efficient and reliable structural engineering solutions.",
-        service3Title: "Electrical & Mechanical Design",
-        service3Text: "Integrated building systems and technical engineering design.",
-        service4Title: "Engineering Supervision",
-        service4Text: "Professional site supervision and quality control throughout construction.",
-        service5Title: "Project Management",
-        service5Text: "Organizing project activities, schedules, resources and delivery.",
-        service6Title: "Interior & Exterior Design",
-        service6Text: "Thoughtful spaces and elegant environments shaped around your needs.",
-        valuesSmall: "OUR PURPOSE",
-        valuesTitle: "Vision & Mission",
-        visionTitle: "Our Vision",
-        visionText: "To become a leading engineering consultancy in Kurdistan Region and Iraq, recognized for innovative designs, professional service and international standards.",
-        missionTitle: "Our Mission",
-        missionText: "To transform clients' ideas into reality through beauty, sustainability, safety and engineering excellence.",
-        projectsSmall: "OUR WORK",
-        projectsTitle: "Architectural Inspiration",
-        projectsIntro: "A selection of architectural inspiration representing our design approach.",
-        project1: "Modern Architecture",
-        project2: "Contemporary Interiors",
-        project3: "Architectural Spaces",
-        contactSmall: "GET IN TOUCH",
-        contactTitle: "Contact AMRAN",
-        contactIntro: "Let's discuss your next project and turn your vision into reality.",
+        nav: ["Home", "Introduction", "Services", "Vision & Mission", "Projects", "Contact"],
+        heroTag: "ENGINEERING • ARCHITECTURE • CONSULTANCY",
+        heroTitle: "We Shape<br><span>What's Next.</span>",
+        heroText: "Engineering Excellence. Architectural Vision. Built to Last.",
+        heroButton: "DISCOVER AMRAN ↗",
+        aboutTag: "01 / INTRODUCTION",
+        aboutTitle: "AMRAN CONSULTING<br><span>OFFICE.</span>",
+        aboutText: "Amran Consulting Office is an engineering and architectural consultancy firm specializing in providing comprehensive engineering and architectural services, project supervision, design development, and technical solutions in accordance with modern engineering standards.<br><br>Our office aims to deliver integrated services that combine architectural creativity, engineering precision, and construction quality, with a strong focus on client satisfaction and transforming our clients' visions into practical, professional solutions.",
+        approach: "OUR APPROACH",
+        approachText: "Creativity, precision and quality in every project.",
+        location: "OUR LOCATION",
+        locationText: "Erbil – Kurdistan Region – Iraq.",
+        servicesTag: "02 / OUR SERVICES",
+        servicesTitle: "Comprehensive expertise.<br><span>Professional solutions.</span>",
+        serviceNames: [
+            "Architectural Design",
+            "Structural Design",
+            "Electrical & Mechanical Design",
+            "Engineering Supervision",
+            "Project Management",
+            "Engineering Consultancy",
+            "Interior & Exterior Design"
+        ],
+        serviceDescriptions: [
+            "Designing residential, commercial and administrative buildings with creative and functional architectural solutions.",
+            "Preparing structural drawings, engineering calculations and technical plans to ensure safety and stability.",
+            "Providing integrated electrical and mechanical systems and engineering solutions.",
+            "Monitoring project execution and ensuring construction quality and engineering standards.",
+            "Planning, organizing and overseeing all stages of project development.",
+            "Providing specialized technical advice and professional engineering solutions.",
+            "Developing modern interior spaces, architectural facades and aesthetic design solutions."
+        ],
+        visionTag: "03 / OUR VISION & MISSION",
+        visionTitles: ["Our <span>Vision.</span>", "Our <span>Mission.</span>", "Our <span>Slogan.</span>"],
+        visionTexts: [
+            "To become one of the leading engineering consultancy firms in the Kurdistan Region and Iraq by delivering innovative designs and comprehensive engineering services that meet international standards.",
+            "To transform our clients' ideas into reality through projects that combine architectural beauty, sustainability, safety and engineering excellence.",
+            "AMRAN — Engineering Excellence, Architectural Vision."
+        ],
+        projectsTag: "04 / OUR PROJECTS",
+        projectsTitle: "Ideas made <span>real.</span>",
+        projectNames: ["Modern Architecture", "Engineering Excellence", "Construction Projects"],
+        projectTypes: ["Architectural Design", "Engineering Design", "Construction & Supervision"],
+        contactTag: "05 / CONTACT US",
+        contactTitle: "Have a project<br>in <span>mind?</span>",
+        contactText: "Let's build something meaningful together.",
         phone: "PHONE",
         email: "EMAIL",
-        location: "LOCATION",
-        locationText: "Star Tower, Block B, 77, Erbil – Kurdistan Region – Iraq.",
-        mapLink: "VIEW LOCATION ON GOOGLE MAPS ↗",
-        contactBoxTitle: "Have a project in mind?",
-        contactBoxText: "Contact our team directly. We would be happy to discuss your ideas and requirements.",
-        whatsappButton: "CONTACT US ON WHATSAPP",
-        footerText: "Engineering Excellence, Architectural Vision.",
-        footerLocation: "Erbil – Kurdistan Region – Iraq"
+        footer: "All Rights Reserved.",
+        whatsapp: "CONTACT US ON WHATSAPP ↗",
+        getInTouch: "GET IN TOUCH ↗"
     },
 
     ar: {
-        navHome: "الرئيسية",
-        navAbout: "من نحن",
-        navServices: "خدماتنا",
-        navProjects: "المشاريع",
-        navContact: "اتصل بنا",
-        heroEyebrow: "عمران للاستشارات الهندسية",
-        heroTitle: 'التميز <span>الهندسي</span> والرؤية المعمارية.',
-        heroText: "نحوّل الأفكار إلى مساحات ملهمة من خلال العمارة المبتكرة والهندسة الدقيقة والإدارة الاحترافية للمشاريع.",
-        heroButton: "ناقش مشروعك معنا",
-        aboutSmall: "من نحن",
-        aboutTitle: "عن عمران",
-        aboutText1: "مكتب عمران الاستشاري هو مكتب هندسي واستشاري متخصص في الخدمات المعمارية والهندسية والإشراف على المشاريع وتطوير التصاميم والحلول الفنية.",
-        aboutText2: "نجمع بين الإبداع المعماري والدقة الهندسية وجودة التنفيذ، مع التركيز على رضا العملاء وتقديم حلول احترافية وعملية.",
-        aboutButton: "اكتشف خدماتنا",
-        servicesSmall: "ماذا نقدم",
-        servicesTitle: "خدماتنا",
-        servicesIntro: "حلول هندسية متكاملة مصممة لتحقيق رؤيتكم.",
-        service1Title: "التصميم المعماري",
-        service1Text: "تصاميم معمارية إبداعية وعملية وتخطيط وتصميم المباني.",
-        service2Title: "التصميم الإنشائي",
-        service2Text: "حلول هندسية إنشائية آمنة وفعالة وموثوقة.",
-        service3Title: "التصميم الكهربائي والميكانيكي",
-        service3Text: "أنظمة المباني المتكاملة والتصاميم الهندسية الفنية.",
-        service4Title: "الإشراف الهندسي",
-        service4Text: "الإشراف الاحترافي على الموقع ومراقبة الجودة أثناء التنفيذ.",
-        service5Title: "إدارة المشاريع",
-        service5Text: "تنظيم أنشطة المشروع والجداول الزمنية والموارد والتنفيذ.",
-        service6Title: "التصميم الداخلي والخارجي",
-        service6Text: "مساحات مدروسة وبيئات أنيقة تلبي احتياجاتكم.",
-        valuesSmall: "هدفنا",
-        valuesTitle: "الرؤية والرسالة",
-        visionTitle: "رؤيتنا",
-        visionText: "أن نصبح من المكاتب الهندسية الاستشارية الرائدة في إقليم كردستان والعراق، من خلال التصاميم المبتكرة والخدمات الاحترافية والمعايير العالمية.",
-        missionTitle: "رسالتنا",
-        missionText: "تحويل أفكار العملاء إلى واقع من خلال الجمال والاستدامة والسلامة والتميز الهندسي.",
-        projectsSmall: "أعمالنا",
-        projectsTitle: "إلهام معماري",
-        projectsIntro: "مجموعة من الصور المعمارية التي تعكس أسلوبنا في التصميم.",
-        project1: "العمارة الحديثة",
-        project2: "التصميم الداخلي المعاصر",
-        project3: "المساحات المعمارية",
-        contactSmall: "تواصل معنا",
-        contactTitle: "اتصل بعمران",
-        contactIntro: "دعونا نناقش مشروعكم القادم ونحوّل رؤيتكم إلى واقع.",
+        nav: ["الرئيسية", "من نحن", "خدماتنا", "الرؤية والرسالة", "مشاريعنا", "اتصل بنا"],
+        heroTag: "الهندسة • العمارة • الاستشارات",
+        heroTitle: "نصنع<br><span>المستقبل.</span>",
+        heroText: "التميز الهندسي. الرؤية المعمارية. جودة تدوم.",
+        heroButton: "اكتشف عمران ↗",
+        aboutTag: "01 / مقدمة",
+        aboutTitle: "مكتب عمران<br><span>الاستشاري.</span>",
+        aboutText: "مكتب عمران الاستشاري هو مكتب هندسي ومعماري متخصص في تقديم الخدمات الهندسية والمعمارية المتكاملة، والإشراف على المشاريع، وتطوير التصاميم، وتقديم الحلول الفنية وفقاً للمعايير الهندسية الحديثة.<br><br>يهدف مكتبنا إلى تقديم خدمات متكاملة تجمع بين الإبداع المعماري والدقة الهندسية وجودة التنفيذ، مع التركيز على رضا العملاء وتحويل رؤاهم إلى حلول عملية واحترافية.",
+        approach: "منهجيتنا",
+        approachText: "الإبداع والدقة والجودة في كل مشروع.",
+        location: "موقعنا",
+        locationText: "أربيل – إقليم كردستان – العراق.",
+        servicesTag: "02 / خدماتنا",
+        servicesTitle: "خبرات متكاملة.<br><span>حلول احترافية.</span>",
+        serviceNames: [
+            "التصميم المعماري",
+            "التصميم الإنشائي",
+            "التصميم الكهربائي والميكانيكي",
+            "الإشراف الهندسي",
+            "إدارة المشاريع",
+            "الاستشارات الهندسية",
+            "التصميم الداخلي والخارجي"
+        ],
+        serviceDescriptions: [
+            "تصميم المباني السكنية والتجارية والإدارية بحلول معمارية إبداعية وعملية.",
+            "إعداد المخططات الإنشائية والحسابات الهندسية والخطط الفنية لضمان السلامة والاستقرار.",
+            "تقديم الأنظمة والحلول الهندسية الكهربائية والميكانيكية المتكاملة.",
+            "متابعة تنفيذ المشاريع وضمان جودة البناء والالتزام بالمعايير الهندسية.",
+            "تخطيط وتنظيم والإشراف على جميع مراحل تطوير المشاريع.",
+            "تقديم الاستشارات الفنية والحلول الهندسية المتخصصة.",
+            "تطوير المساحات الداخلية الحديثة والواجهات المعمارية والحلول الجمالية."
+        ],
+        visionTag: "03 / الرؤية والرسالة",
+        visionTitles: ["رؤيتنا <span>.</span>", "رسالتنا <span>.</span>", "شعارنا <span>.</span>"],
+        visionTexts: [
+            "أن نكون من المكاتب الاستشارية الهندسية الرائدة في إقليم كردستان والعراق من خلال تقديم تصاميم مبتكرة وخدمات هندسية متكاملة تلبي المعايير الدولية.",
+            "تحويل أفكار عملائنا إلى واقع من خلال مشاريع تجمع بين الجمال المعماري والاستدامة والسلامة والتميز الهندسي.",
+            "عمران — التميز الهندسي، الرؤية المعمارية."
+        ],
+        projectsTag: "04 / مشاريعنا",
+        projectsTitle: "أفكار تتحول إلى <span>واقع.</span>",
+        projectNames: ["العمارة الحديثة", "التميز الهندسي", "مشاريع البناء"],
+        projectTypes: ["التصميم المعماري", "التصميم الهندسي", "البناء والإشراف"],
+        contactTag: "05 / اتصل بنا",
+        contactTitle: "هل لديك مشروع<br>في <span>ذهنك؟</span>",
+        contactText: "دعنا نبني شيئاً مميزاً معاً.",
         phone: "الهاتف",
         email: "البريد الإلكتروني",
-        location: "الموقع",
-        locationText: "ستار تاور، بلوك B، 77، أربيل – إقليم كردستان – العراق.",
-        mapLink: "عرض الموقع على خرائط جوجل ↗",
-        contactBoxTitle: "هل لديكم مشروع؟",
-        contactBoxText: "تواصلوا مع فريقنا مباشرة. يسعدنا مناقشة أفكاركم ومتطلباتكم.",
-        whatsappButton: "تواصل معنا عبر واتساب",
-        footerText: "التميز الهندسي، والرؤية المعمارية.",
-        footerLocation: "أربيل – إقليم كردستان – العراق"
+        footer: "جميع الحقوق محفوظة.",
+        whatsapp: "تواصل معنا عبر واتساب ↗",
+        getInTouch: "تواصل معنا ↗"
     },
 
     ku: {
-        navHome: "سەرەتا",
-        navAbout: "دەربارە",
-        navServices: "خزمەتگوزارییەکان",
-        navProjects: "پڕۆژەکان",
-        navContact: "پەیوەندی",
-        heroEyebrow: "عمران بۆ ڕاوێژکاری ئەندازیاری",
-        heroTitle: 'تایبەتمەندی <span>ئەندازیاری</span> و دیدگای تەلارسازی.',
-        heroText: "بیرۆکەکان دەگۆڕین بۆ شوێنی سەرنجڕاکێش بە تەلارسازی نوێ، ئەندازیاری ورد و بەڕێوەبردنی پیشەیی پڕۆژەکان.",
-        heroButton: "پڕۆژەکەت لەگەڵمان باس بکە",
-        aboutSmall: "ئێمە کێین",
-        aboutTitle: "دەربارەی عمران",
-        aboutText1: "نووسینگەی ڕاوێژکاری عمران نووسینگەیەکی ئەندازیاری و ڕاوێژکارییە کە پسپۆڕە لە خزمەتگوزارییە تەلارسازی و ئەندازیارییەکان، چاودێری پڕۆژەکان، پەرەپێدانی دیزاین و چارەسەری تەکنیکی.",
-        aboutText2: "ئێمە داهێنانی تەلارسازی، وردی ئەندازیاری و کوالێتی جێبەجێکردن تێکەڵ دەکەین و گرنگی بە ڕەزامەندی کڕیار و چارەسەری پیشەیی دەدەین.",
-        aboutButton: "خزمەتگوزارییەکانمان ببینە",
-        servicesSmall: "چی پێشکەش دەکەین",
-        servicesTitle: "خزمەتگوزارییەکانمان",
-        servicesIntro: "چارەسەری ئەندازیاری تەواو بۆ گەیشتن بە دیدگای ئێوە.",
-        service1Title: "دیزاینی تەلارسازی",
-        service1Text: "بیرۆکە و دیزاینی تەلارسازی داهێنەرانە و کرداری بۆ بیناکان.",
-        service2Title: "دیزاینی ستراکچەری",
-        service2Text: "چارەسەری ئەندازیاری ستراکچەری سەلامەت و کارا و متمانەپێکراو.",
-        service3Title: "دیزاینی کارەبا و میکانیک",
-        service3Text: "سیستەمە یەکگرتووەکانی بینا و دیزاینی ئەندازیاری تەکنیکی.",
-        service4Title: "چاودێری ئەندازیاری",
-        service4Text: "چاودێری پیشەیی لە شوێنی کار و کۆنترۆڵی کوالێتی لە ماوەی جێبەجێکردندا.",
-        service5Title: "بەڕێوەبردنی پڕۆژە",
-        service5Text: "ڕێکخستنی چالاکییەکان، خشتەی کات، سەرچاوەکان و تەواوکردنی پڕۆژە.",
-        service6Title: "دیزاینی ناوەوە و دەرەوە",
-        service6Text: "شوێنی بیرلێکراوە و ژینگەیەکی جوان کە لەگەڵ پێویستییەکانتان بگونجێت.",
-        valuesSmall: "ئامانجمان",
-        valuesTitle: "دیدگا و پەیام",
-        visionTitle: "دیدگامان",
-        visionText: "بوون بە یەکێک لە نووسینگە ڕاوێژکارییە ئەندازیارییە پێشەنگەکان لە هەرێمی کوردستان و عێراق، بە دیزاینی داهێنەرانە و خزمەتگوزاری پیشەیی.",
-        missionTitle: "پەیاممان",
-        missionText: "گۆڕینی بیرۆکەکانی کڕیاران بۆ ڕاستی بە جوانی، بەردەوامی، سەلامەتی و تایبەتمەندی ئەندازیاری.",
-        projectsSmall: "کارەکانمان",
-        projectsTitle: "داهێنانی تەلارسازی",
-        projectsIntro: "کۆمەڵێک وێنەی تەلارسازی کە شێوازی دیزاینکردنمان پیشان دەدەن.",
-        project1: "تەلارسازی مۆدێرن",
-        project2: "دیزاینی ناوەوەی هاوچەرخ",
-        project3: "شوێنە تەلارسازییەکان",
-        contactSmall: "پەیوەندیمان پێوە بکە",
-        contactTitle: "پەیوەندی بە عمران",
-        contactIntro: "با دەربارەی پڕۆژەی داهاتووتان گفتوگۆ بکەین و دیدگاکەتان بکەینە ڕاستی.",
+        nav: ["سەرەکی", "دەربارەمان", "خزمەتگوزارییەکان", "بینین و ئەرک", "پڕۆژەکان", "پەیوەندیمان پێوە بکە"],
+        heroTag: "ئەندازیاری • تەلارسازی • ڕاوێژکاری",
+        heroTitle: "ئێمە داهاتوو<br><span>دروست دەکەین.</span>",
+        heroText: "باشترین ئەندازیاری. بینینی تەلارسازی. کوالێتییەکی بەردەوام.",
+        heroButton: "زیاتر دەربارەی عمران ↗",
+        aboutTag: "01 / پێشەکی",
+        aboutTitle: "نووسینگەی ڕاوێژکاری<br><span>عمران.</span>",
+        aboutText: "نووسینگەی ڕاوێژکاری عمران نووسینگەیەکی ئەندازیاری و تەلارسازییە کە پسپۆڕە لە پێشکەشکردنی خزمەتگوزارییە ئەندازیاری و تەلارسازییە گشتگیرەکان، چاودێریکردنی پڕۆژەکان، پەرەپێدانی دیزاین و چارەسەری تەکنیکی بەپێی ستانداردە ئەندازیارییە نوێیەکان.<br><br>ئامانجی نووسینگەکەمان پێشکەشکردنی خزمەتگوزارییەکی یەکگرتووە کە داهێنانی تەلارسازی، وردیی ئەندازیاری و کوالێتیی جێبەجێکردن کۆدەکاتەوە، لەگەڵ گرنگیدان بە ڕەزامەندی کڕیار و گۆڕینی بیرۆکەکانیان بۆ چارەسەری کرداری و پیشەیی.",
+        approach: "شێوازی کارکردنمان",
+        approachText: "داهێنان، وردی و کوالێتی لە هەموو پڕۆژەیەکدا.",
+        location: "شوێنی ئێمە",
+        locationText: "هەولێر – هەرێمی کوردستان – عێراق.",
+        servicesTag: "02 / خزمەتگوزارییەکانمان",
+        servicesTitle: "شارەزایی تەواو.<br><span>چارەسەری پیشەیی.</span>",
+        serviceNames: [
+            "دیزاینی تەلارسازی",
+            "دیزاینی پێکهاتەیی",
+            "دیزاینی کارەبا و میکانیک",
+            "چاودێری ئەندازیاری",
+            "بەڕێوەبردنی پڕۆژەکان",
+            "ڕاوێژکاری ئەندازیاری",
+            "دیزاینی ناوەوە و دەرەوە"
+        ],
+        serviceDescriptions: [
+            "دیزاینکردنی بینای نیشتەجێبوون، بازرگانی و کارگێڕی بە چارەسەری تەلارسازیی داهێنەرانە و کرداری.",
+            "ئامادەکردنی نەخشە پێکهاتەییەکان، هەژمارە ئەندازیارییەکان و پلانە تەکنیکییەکان بۆ دڵنیابوون لە سەلامەتی و جێگیری.",
+            "پێشکەشکردنی سیستەم و چارەسەری ئەندازیاریی یەکگرتووی کارەبا و میکانیک.",
+            "چاودێریکردنی جێبەجێکردنی پڕۆژەکان و دڵنیابوون لە کوالێتیی بیناسازی و ستانداردە ئەندازیارییەکان.",
+            "پلان دانان، ڕێکخستن و چاودێریکردنی هەموو قۆناغەکانی گەشەپێدانی پڕۆژەکان.",
+            "پێشکەشکردنی ڕاوێژی تەکنیکی و چارەسەری ئەندازیاریی پسپۆڕانە.",
+            "پەرەپێدانی شوێنی ناوەوەی مۆدێرن، ڕووکارە تەلارسازییەکان و چارەسەری جوانکاری."
+        ],
+        visionTag: "03 / بینین و ئەرکمان",
+        visionTitles: ["بینینمان <span>.</span>", "ئەرکمان <span>.</span>", "دروشمان <span>.</span>"],
+        visionTexts: [
+            "بوون بە یەکێک لە نووسینگە ڕاوێژکارییە ئەندازیارییە پێشەنگەکان لە هەرێمی کوردستان و عێراق، بە پێشکەشکردنی دیزاینی نوێ و خزمەتگوزاریی ئەندازیاریی گشتگیر کە لەگەڵ ستانداردە نێودەوڵەتییەکان بگونجێت.",
+            "گۆڕینی بیرۆکەکانی کڕیارەکانمان بۆ ڕاستی، لە ڕێگەی پڕۆژەیەکەوە کە جوانیی تەلارسازی، بەردەوامی، سەلامەتی و باشترین ئەندازیاری کۆدەکاتەوە.",
+            "عمران — باشترین ئەندازیاری، بینینی تەلارسازی."
+        ],
+        projectsTag: "04 / پڕۆژەکانمان",
+        projectsTitle: "بیرۆکەکان دەبنە <span>ڕاستی.</span>",
+        projectNames: ["تەلارسازیی مۆدێرن", "باشترین ئەندازیاری", "پڕۆژەکانی بیناسازی"],
+        projectTypes: ["دیزاینی تەلارسازی", "دیزاینی ئەندازیاری", "بیناسازی و چاودێری"],
+        contactTag: "05 / پەیوەندیمان پێوە بکە",
+        contactTitle: "پڕۆژەیەکت<br>لە <span>بیرە؟</span>",
+        contactText: "با پێکەوە شتێکی گرنگ دروست بکەین.",
         phone: "تەلەفۆن",
         email: "ئیمەیڵ",
-        location: "شوێن",
-        locationText: "ستار تاوەر، بلۆکی B، 77، هەولێر – هەرێمی کوردستان – عێراق.",
-        mapLink: "شوێنەکە لەسەر نەخشەی گووگڵ ببینە ↗",
-        contactBoxTitle: "پڕۆژەیەکت لە مێشکدایە؟",
-        contactBoxText: "ڕاستەوخۆ پەیوەندی بە تیمەکەمانەوە بکە. بە خۆشحاڵییەوە بیرۆکە و پێداویستییەکانتان تاوتوێ دەکەین.",
-        whatsappButton: "پەیوەندیمان پێوە بکە لە واتساپ",
-        footerText: "تایبەتمەندی ئەندازیاری، دیدگای تەلارسازی.",
-        footerLocation: "هەولێر – هەرێمی کوردستان – عێراق"
+        footer: "هەموو مافەکان پارێزراون.",
+        whatsapp: "پەیوەندیمان پێوە بکە لە واتساپ ↗",
+        getInTouch: "پەیوەندیمان پێوە بکە ↗"
     }
 };
 
-// Change website language
+function setContent(selector, values) {
+    const elements = document.querySelectorAll(selector);
 
-function setLanguage(language) {
-    const dictionary = translations[language];
-
-    if (!dictionary) return;
-
-    document.documentElement.lang = language;
-    document.body.dir = language === "en" ? "ltr" : "rtl";
-
-    document.querySelectorAll("[data-i]").forEach(element => {
-        const key = element.getAttribute("data-i");
-
-        if (dictionary[key] !== undefined) {
-            element.innerHTML = dictionary[key];
+    elements.forEach((element, index) => {
+        if (values[index] !== undefined) {
+            element.innerHTML = values[index];
         }
     });
+}
 
-    document.querySelectorAll("[data-lang]").forEach(button => {
-        button.classList.toggle(
-            "active",
-            button.dataset.lang === language
-        );
+function changeLanguage(lang) {
+    const t = translations[lang];
+    if (!t) return;
+
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+
+    document.querySelectorAll(".lang-btn").forEach(button => {
+        button.classList.toggle("active", button.dataset.lang === lang);
     });
 
-    localStorage.setItem("amran-language", language);
+    setContent("nav a", t.nav);
+
+    setContent(".hero .subtitle", [t.heroTag]);
+    setContent(".hero h1", [t.heroTitle]);
+    setContent(".hero-content > p:not(.subtitle)", [t.heroText]);
+    setContent(".hero .btn", [t.heroButton]);
+
+    setContent("#about > .tag", [t.aboutTag]);
+    setContent("#about > h2", [t.aboutTitle]);
+    setContent("#about > .description", [t.aboutText]);
+    setContent("#about .intro-details h3", [t.approach, t.location]);
+    setContent("#about .intro-details p", [t.approachText, t.locationText]);
+
+    setContent("#services > .tag", [t.servicesTag]);
+    setContent("#services > h2", [t.servicesTitle]);
+    setContent("#services .service h3", t.serviceNames);
+    setContent("#services .service p", t.serviceDescriptions);
+
+    setContent("#vision > .tag", [t.visionTag]);
+    setContent("#vision .vision-block h2", t.visionTitles);
+    setContent("#vision .vision-block p", t.visionTexts);
+
+    setContent("#projects > .tag", [t.projectsTag]);
+    setContent("#projects > h2", [t.projectsTitle]);
+    setContent("#projects .project-card h3", t.projectNames);
+    setContent("#projects .project-card p", t.projectTypes);
+
+    setContent("#contact > .tag", [t.contactTag]);
+    setContent("#contact > h2", [t.contactTitle]);
+    setContent("#contact > p:not(.tag)", [t.contactText]);
+    setContent("#contact .contact-details h3", [t.phone, t.email, t.location]);
+    setContent("#contact .btn", [t.whatsapp]);
+
+    setContent("footer p", [`© ${new Date().getFullYear()} AMRAN CONSULTING OFFICE. ${t.footer}`]);
+    setContent("footer > a:last-child", [t.getInTouch]);
+
+    localStorage.setItem("amran-language", lang);
 }
 
 // Language buttons
-
-document.querySelectorAll("[data-lang]").forEach(button => {
+document.querySelectorAll(".lang-btn").forEach(button => {
     button.addEventListener("click", () => {
-        setLanguage(button.dataset.lang);
+        changeLanguage(button.dataset.lang);
     });
 });
 
 // Mobile navigation
+const menu = document.getElementById("menu");
+const nav = document.getElementById("nav");
 
-const menuButton = document.querySelector(".menu-toggle");
-const navigation = document.getElementById("navigation");
-
-menuButton.addEventListener("click", () => {
-    navigation.classList.toggle("open");
-});
-
-document.querySelectorAll("#navigation a").forEach(link => {
-    link.addEventListener("click", () => {
-        navigation.classList.remove("open");
+if (menu && nav) {
+    menu.addEventListener("click", () => {
+        const isOpen = nav.classList.toggle("active");
+        menu.setAttribute("aria-expanded", isOpen);
     });
-});
 
-// Automatic copyright year
+    nav.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", () => {
+            nav.classList.remove("active");
+            menu.setAttribute("aria-expanded", "false");
+        });
+    });
+}
 
-document.getElementById("year").textContent = new Date().getFullYear();
+// Current year
+const year = document.getElementById("year");
+if (year) year.textContent = new Date().getFullYear();
 
 // Remember selected language
-
 const savedLanguage = localStorage.getItem("amran-language") || "en";
-setLanguage(savedLanguage);
+changeLanguage(savedLanguage);
