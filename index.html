@@ -1,91 +1,174 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="AMRAN Consulting Office - Engineering, Architecture and Construction Consultancy in Erbil, Kurdistan Region, Iraq.">
-
     <title>AMRAN CONSULTING OFFICE | Engineering & Architecture</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
+
+    <style>
+        .language-switch {
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .lang-btn {
+            background: transparent;
+            color: #aaa;
+            border: 1px solid #444;
+            padding: 8px 11px;
+            cursor: pointer;
+            font-size: 12px;
+            border-radius: 3px;
+            transition: .3s;
+        }
+
+        .lang-btn.active,
+        .lang-btn:hover {
+            background: #a58b65;
+            color: white;
+            border-color: #a58b65;
+        }
+
+        html[dir="rtl"] body {
+            direction: rtl;
+            text-align: right;
+            font-family: "Noto Sans Arabic", sans-serif;
+        }
+
+        html[dir="rtl"] .hero-content,
+        html[dir="rtl"] .about,
+        html[dir="rtl"] .services,
+        html[dir="rtl"] .projects,
+        html[dir="rtl"] .contact {
+            text-align: right;
+        }
+
+        html[dir="rtl"] .service {
+            direction: rtl;
+        }
+
+        html[dir="rtl"] .contact-details {
+            direction: rtl;
+        }
+
+        html[dir="rtl"] nav {
+            direction: rtl;
+        }
+
+        @media(max-width: 768px) {
+            .header {
+                flex-wrap: wrap;
+            }
+
+            .language-switch {
+                margin-left: auto;
+                margin-right: 10px;
+            }
+
+            .lang-btn {
+                padding: 7px 8px;
+                font-size: 11px;
+            }
+
+            html[dir="rtl"] .language-switch {
+                margin-left: 0;
+                margin-right: auto;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
 <header class="header">
+
     <a href="#home" class="logo">AMRAN <span>OFFICE.</span></a>
 
     <nav id="nav">
-        <a href="#home">Home</a>
-        <a href="#about">Introduction</a>
-        <a href="#services">Services</a>
-        <a href="#vision">Vision & Mission</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+        <a href="#home" data-i="home">Home</a>
+        <a href="#about" data-i="aboutNav">Introduction</a>
+        <a href="#services" data-i="servicesNav">Services</a>
+        <a href="#vision" data-i="visionNav">Vision & Mission</a>
+        <a href="#projects" data-i="projectsNav">Projects</a>
+        <a href="#contact" data-i="contactNav">Contact</a>
     </nav>
 
+    <div class="language-switch">
+        <button class="lang-btn active" data-lang="en">EN</button>
+        <button class="lang-btn" data-lang="ar">عربي</button>
+        <button class="lang-btn" data-lang="ku">کوردی</button>
+    </div>
+
     <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+
 </header>
 
 <!-- HERO -->
 
 <section class="hero" id="home">
-    <div class="hero-content">
-        <p class="subtitle">ENGINEERING • ARCHITECTURE • CONSULTANCY</p>
 
-        <h1>
+    <div class="hero-content">
+
+        <p class="subtitle" data-i="heroTag">
+            ENGINEERING • ARCHITECTURE • CONSULTANCY
+        </p>
+
+        <h1 data-i="heroTitle">
             We Shape<br>
             <span>What's Next.</span>
         </h1>
 
-        <p>Engineering Excellence. Architectural Vision. Built to Last.</p>
+        <p data-i="heroText">
+            Engineering Excellence. Architectural Vision. Built to Last.
+        </p>
 
-        <a href="#about" class="btn">DISCOVER AMRAN ↗</a>
+        <a href="#about" class="btn" data-i="heroButton">
+            DISCOVER AMRAN ↗
+        </a>
+
     </div>
 
     <div class="hero-number">01 / 06</div>
+
 </section>
 
 <!-- INTRODUCTION -->
 
 <section class="about section" id="about">
 
-    <p class="tag">01 / INTRODUCTION</p>
+    <p class="tag" data-i="aboutTag">01 / INTRODUCTION</p>
 
-    <h2>
+    <h2 data-i="aboutTitle">
         AMRAN CONSULTING<br>
         <span>OFFICE.</span>
     </h2>
 
-    <p class="description">
-        Amran Consulting Office is an engineering and architectural
-        consultancy firm specializing in providing comprehensive
-        engineering and architectural services, project supervision,
-        design development, and technical solutions in accordance
-        with modern engineering standards.
+    <p class="description" data-i="aboutText">
+        Amran Consulting Office is an engineering and architectural consultancy firm specializing in providing comprehensive engineering and architectural services, project supervision, design development, and technical solutions in accordance with modern engineering standards.
         <br><br>
-
-        Our office aims to deliver integrated services that combine
-        architectural creativity, engineering precision, and
-        construction quality, with a strong focus on client
-        satisfaction and transforming our clients' visions into
-        practical, professional solutions.
+        Our office aims to deliver integrated services that combine architectural creativity, engineering precision, and construction quality, with a strong focus on client satisfaction and transforming our clients' visions into practical, professional solutions.
     </p>
 
     <div class="intro-details">
+
         <div>
-            <h3>OUR APPROACH</h3>
-            <p>Creativity, precision and quality in every project.</p>
+            <h3 data-i="approach">OUR APPROACH</h3>
+            <p data-i="approachText">Creativity, precision and quality in every project.</p>
         </div>
 
         <div>
-            <h3>OUR LOCATION</h3>
-            <p>Erbil – Kurdistan Region – Iraq.</p>
+            <h3 data-i="location">OUR LOCATION</h3>
+            <p data-i="locationText">Erbil – Kurdistan Region – Iraq.</p>
         </div>
+
     </div>
 
 </section>
@@ -94,9 +177,9 @@
 
 <section class="services section" id="services">
 
-    <p class="tag">02 / OUR SERVICES</p>
+    <p class="tag" data-i="servicesTag">02 / OUR SERVICES</p>
 
-    <h2>
+    <h2 data-i="servicesTitle">
         Comprehensive expertise.<br>
         <span>Professional solutions.</span>
     </h2>
@@ -104,56 +187,56 @@
     <div class="service">
         <span>01</span>
         <div>
-            <h3>Architectural Design</h3>
-            <p>Designing residential, commercial and administrative buildings with creative and functional architectural solutions.</p>
+            <h3 data-i="s1">Architectural Design</h3>
+            <p data-i="sd1">Designing residential, commercial and administrative buildings with creative and functional architectural solutions.</p>
         </div>
     </div>
 
     <div class="service">
         <span>02</span>
         <div>
-            <h3>Structural Design</h3>
-            <p>Preparing structural drawings, engineering calculations and technical plans to ensure safety and stability.</p>
+            <h3 data-i="s2">Structural Design</h3>
+            <p data-i="sd2">Preparing structural drawings, engineering calculations and technical plans to ensure safety and stability.</p>
         </div>
     </div>
 
     <div class="service">
         <span>03</span>
         <div>
-            <h3>Electrical & Mechanical Design</h3>
-            <p>Providing integrated electrical and mechanical systems and engineering solutions.</p>
+            <h3 data-i="s3">Electrical & Mechanical Design</h3>
+            <p data-i="sd3">Providing integrated electrical and mechanical systems and engineering solutions.</p>
         </div>
     </div>
 
     <div class="service">
         <span>04</span>
         <div>
-            <h3>Engineering Supervision</h3>
-            <p>Monitoring project execution and ensuring construction quality and engineering standards.</p>
+            <h3 data-i="s4">Engineering Supervision</h3>
+            <p data-i="sd4">Monitoring project execution and ensuring construction quality and engineering standards.</p>
         </div>
     </div>
 
     <div class="service">
         <span>05</span>
         <div>
-            <h3>Project Management</h3>
-            <p>Planning, organizing and overseeing all stages of project development.</p>
+            <h3 data-i="s5">Project Management</h3>
+            <p data-i="sd5">Planning, organizing and overseeing all stages of project development.</p>
         </div>
     </div>
 
     <div class="service">
         <span>06</span>
         <div>
-            <h3>Engineering Consultancy</h3>
-            <p>Providing specialized technical advice and professional engineering solutions.</p>
+            <h3 data-i="s6">Engineering Consultancy</h3>
+            <p data-i="sd6">Providing specialized technical advice and professional engineering solutions.</p>
         </div>
     </div>
 
     <div class="service">
         <span>07</span>
         <div>
-            <h3>Interior & Exterior Design</h3>
-            <p>Developing modern interior spaces, architectural facades and aesthetic design solutions.</p>
+            <h3 data-i="s7">Interior & Exterior Design</h3>
+            <p data-i="sd7">Developing modern interior spaces, architectural facades and aesthetic design solutions.</p>
         </div>
     </div>
 
@@ -163,33 +246,25 @@
 
 <section class="about section" id="vision">
 
-    <p class="tag">03 / OUR VISION & MISSION</p>
+    <p class="tag" data-i="visionTag">03 / OUR VISION & MISSION</p>
 
     <div class="vision-block">
-        <h2>Our <span>Vision.</span></h2>
-
-        <p class="description">
-            To become one of the leading engineering consultancy
-            firms in the Kurdistan Region and Iraq by delivering
-            innovative designs and comprehensive engineering
-            services that meet international standards.
+        <h2 data-i="visionTitle">Our <span>Vision.</span></h2>
+        <p class="description" data-i="visionText">
+            To become one of the leading engineering consultancy firms in the Kurdistan Region and Iraq by delivering innovative designs and comprehensive engineering services that meet international standards.
         </p>
     </div>
 
     <div class="vision-block">
-        <h2>Our <span>Mission.</span></h2>
-
-        <p class="description">
-            To transform our clients' ideas into reality through
-            projects that combine architectural beauty,
-            sustainability, safety and engineering excellence.
+        <h2 data-i="missionTitle">Our <span>Mission.</span></h2>
+        <p class="description" data-i="missionText">
+            To transform our clients' ideas into reality through projects that combine architectural beauty, sustainability, safety and engineering excellence.
         </p>
     </div>
 
     <div class="vision-block">
-        <h2>Our <span>Slogan.</span></h2>
-
-        <p class="description">
+        <h2 data-i="sloganTitle">Our <span>Slogan.</span></h2>
+        <p class="description" data-i="sloganText">
             AMRAN — Engineering Excellence, Architectural Vision.
         </p>
     </div>
@@ -200,28 +275,28 @@
 
 <section class="projects section" id="projects">
 
-    <p class="tag">04 / OUR PROJECTS</p>
+    <p class="tag" data-i="projectsTag">04 / OUR PROJECTS</p>
 
-    <h2>Ideas made <span>real.</span></h2>
+    <h2 data-i="projectsTitle">Ideas made <span>real.</span></h2>
 
     <div class="project-grid">
 
         <div class="project-card">
             <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=900" alt="Modern architectural design">
-            <h3>Modern Architecture</h3>
-            <p>Architectural Design</p>
+            <h3 data-i="p1">Modern Architecture</h3>
+            <p data-i="pt1">Architectural Design</p>
         </div>
 
         <div class="project-card">
             <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=900" alt="Engineering building">
-            <h3>Engineering Excellence</h3>
-            <p>Engineering Design</p>
+            <h3 data-i="p2">Engineering Excellence</h3>
+            <p data-i="pt2">Engineering Design</p>
         </div>
 
         <div class="project-card">
             <img src="https://images.unsplash.com/photo-1541976590-71394164e6e8?w=900" alt="Construction project">
-            <h3>Construction Projects</h3>
-            <p>Construction & Supervision</p>
+            <h3 data-i="p3">Construction Projects</h3>
+            <p data-i="pt3">Construction & Supervision</p>
         </div>
 
     </div>
@@ -232,32 +307,32 @@
 
 <section class="contact section" id="contact">
 
-    <p class="tag">05 / CONTACT US</p>
+    <p class="tag" data-i="contactTag">05 / CONTACT US</p>
 
-    <h2>
+    <h2 data-i="contactTitle">
         Have a project<br>
         in <span>mind?</span>
     </h2>
 
-    <p>Let's build something meaningful together.</p>
+    <p data-i="contactText">Let's build something meaningful together.</p>
 
     <div class="contact-details">
 
         <div>
-            <h3>PHONE</h3>
+            <h3 data-i="phone">PHONE</h3>
             <a href="tel:07504607806">07504607806</a>
         </div>
 
         <div>
-            <h3>EMAIL</h3>
+            <h3 data-i="email">EMAIL</h3>
             <a href="mailto:AMRANOFFICE@yahoo.com">
                 AMRANOFFICE@yahoo.com
             </a>
         </div>
 
         <div>
-            <h3>LOCATION</h3>
-            <p>Erbil, Kurdistan Region, Iraq</p>
+            <h3 data-i="location">LOCATION</h3>
+            <p data-i="locationText">Erbil – Kurdistan Region – Iraq.</p>
         </div>
 
     </div>
@@ -265,7 +340,8 @@
     <a href="https://wa.me/9647504607806"
        class="btn"
        target="_blank"
-       rel="noopener">
+       rel="noopener"
+       data-i="whatsapp">
        CONTACT US ON WHATSAPP ↗
     </a>
 
@@ -277,13 +353,304 @@
 
     <a href="#home" class="logo">AMRAN <span>OFFICE.</span></a>
 
-    <p>© <span id="year"></span> AMRAN CONSULTING OFFICE. All Rights Reserved.</p>
+    <p>
+        © <span id="year"></span>
+        AMRAN CONSULTING OFFICE.
+        <span data-i="rights">All Rights Reserved.</span>
+    </p>
 
-    <a href="mailto:AMRANOFFICE@yahoo.com">GET IN TOUCH ↗</a>
+    <a href="mailto:AMRANOFFICE@yahoo.com" data-i="getInTouch">
+        GET IN TOUCH ↗
+    </a>
 
 </footer>
 
-<script src="script.js"></script>
+<!-- LANGUAGE SYSTEM -->
+
+<script>
+
+const translations = {
+
+en: {
+home:"Home",
+aboutNav:"Introduction",
+servicesNav:"Services",
+visionNav:"Vision & Mission",
+projectsNav:"Projects",
+contactNav:"Contact",
+
+heroTag:"ENGINEERING • ARCHITECTURE • CONSULTANCY",
+heroTitle:"We Shape<br><span>What's Next.</span>",
+heroText:"Engineering Excellence. Architectural Vision. Built to Last.",
+heroButton:"DISCOVER AMRAN ↗",
+
+aboutTag:"01 / INTRODUCTION",
+aboutTitle:"AMRAN CONSULTING<br><span>OFFICE.</span>",
+aboutText:"Amran Consulting Office is an engineering and architectural consultancy firm specializing in providing comprehensive engineering and architectural services, project supervision, design development, and technical solutions in accordance with modern engineering standards.<br><br>Our office aims to deliver integrated services that combine architectural creativity, engineering precision, and construction quality, with a strong focus on client satisfaction and transforming our clients' visions into practical, professional solutions.",
+
+approach:"OUR APPROACH",
+approachText:"Creativity, precision and quality in every project.",
+location:"OUR LOCATION",
+locationText:"Erbil – Kurdistan Region – Iraq.",
+
+servicesTag:"02 / OUR SERVICES",
+servicesTitle:"Comprehensive expertise.<br><span>Professional solutions.</span>",
+
+s1:"Architectural Design",
+sd1:"Designing residential, commercial and administrative buildings with creative and functional architectural solutions.",
+s2:"Structural Design",
+sd2:"Preparing structural drawings, engineering calculations and technical plans to ensure safety and stability.",
+s3:"Electrical & Mechanical Design",
+sd3:"Providing integrated electrical and mechanical systems and engineering solutions.",
+s4:"Engineering Supervision",
+sd4:"Monitoring project execution and ensuring construction quality and engineering standards.",
+s5:"Project Management",
+sd5:"Planning, organizing and overseeing all stages of project development.",
+s6:"Engineering Consultancy",
+sd6:"Providing specialized technical advice and professional engineering solutions.",
+s7:"Interior & Exterior Design",
+sd7:"Developing modern interior spaces, architectural facades and aesthetic design solutions.",
+
+visionTag:"03 / OUR VISION & MISSION",
+visionTitle:"Our <span>Vision.</span>",
+visionText:"To become one of the leading engineering consultancy firms in the Kurdistan Region and Iraq by delivering innovative designs and comprehensive engineering services that meet international standards.",
+
+missionTitle:"Our <span>Mission.</span>",
+missionText:"To transform our clients' ideas into reality through projects that combine architectural beauty, sustainability, safety and engineering excellence.",
+
+sloganTitle:"Our <span>Slogan.</span>",
+sloganText:"AMRAN — Engineering Excellence, Architectural Vision.",
+
+projectsTag:"04 / OUR PROJECTS",
+projectsTitle:"Ideas made <span>real.</span>",
+p1:"Modern Architecture",
+pt1:"Architectural Design",
+p2:"Engineering Excellence",
+pt2:"Engineering Design",
+p3:"Construction Projects",
+pt3:"Construction & Supervision",
+
+contactTag:"05 / CONTACT US",
+contactTitle:"Have a project<br>in <span>mind?</span>",
+contactText:"Let's build something meaningful together.",
+phone:"PHONE",
+email:"EMAIL",
+whatsapp:"CONTACT US ON WHATSAPP ↗",
+rights:"All Rights Reserved.",
+getInTouch:"GET IN TOUCH ↗"
+},
+
+ar: {
+home:"الرئيسية",
+aboutNav:"مقدمة",
+servicesNav:"خدماتنا",
+visionNav:"الرؤية والرسالة",
+projectsNav:"مشاريعنا",
+contactNav:"اتصل بنا",
+
+heroTag:"الهندسة • العمارة • الاستشارات",
+heroTitle:"نصنع<br><span>المستقبل.</span>",
+heroText:"التميز الهندسي. الرؤية المعمارية. جودة تدوم.",
+heroButton:"اكتشف عمران ↗",
+
+aboutTag:"01 / مقدمة",
+aboutTitle:"مكتب عمران<br><span>الاستشاري.</span>",
+aboutText:"مكتب عمران الاستشاري هو مكتب هندسي ومعماري متخصص في تقديم الخدمات الهندسية والمعمارية المتكاملة، والإشراف على المشاريع، وتطوير التصاميم، وتقديم الحلول الفنية وفقاً للمعايير الهندسية الحديثة.<br><br>يهدف مكتبنا إلى تقديم خدمات متكاملة تجمع بين الإبداع المعماري والدقة الهندسية وجودة التنفيذ، مع التركيز على رضا العملاء وتحويل رؤاهم إلى حلول عملية واحترافية.",
+
+approach:"منهجيتنا",
+approachText:"الإبداع والدقة والجودة في كل مشروع.",
+location:"موقعنا",
+locationText:"أربيل – إقليم كردستان – العراق.",
+
+servicesTag:"02 / خدماتنا",
+servicesTitle:"خبرات متكاملة.<br><span>حلول احترافية.</span>",
+
+s1:"التصميم المعماري",
+sd1:"تصميم المباني السكنية والتجارية والإدارية بحلول معمارية إبداعية وعملية.",
+s2:"التصميم الإنشائي",
+sd2:"إعداد المخططات الإنشائية والحسابات الهندسية والخطط الفنية لضمان السلامة والاستقرار.",
+s3:"التصميم الكهربائي والميكانيكي",
+sd3:"تقديم الأنظمة والحلول الهندسية الكهربائية والميكانيكية المتكاملة.",
+s4:"الإشراف الهندسي",
+sd4:"متابعة تنفيذ المشاريع وضمان جودة البناء والالتزام بالمعايير الهندسية.",
+s5:"إدارة المشاريع",
+sd5:"تخطيط وتنظيم والإشراف على جميع مراحل تطوير المشاريع.",
+s6:"الاستشارات الهندسية",
+sd6:"تقديم الاستشارات الفنية والحلول الهندسية المتخصصة.",
+s7:"التصميم الداخلي والخارجي",
+sd7:"تطوير المساحات الداخلية الحديثة والواجهات المعمارية والحلول الجمالية.",
+
+visionTag:"03 / الرؤية والرسالة",
+visionTitle:"رؤيتنا <span>.</span>",
+visionText:"أن نكون من المكاتب الاستشارية الهندسية الرائدة في إقليم كردستان والعراق من خلال تقديم تصاميم مبتكرة وخدمات هندسية متكاملة تلبي المعايير الدولية.",
+
+missionTitle:"رسالتنا <span>.</span>",
+missionText:"تحويل أفكار عملائنا إلى واقع من خلال مشاريع تجمع بين الجمال المعماري والاستدامة والسلامة والتميز الهندسي.",
+
+sloganTitle:"شعارنا <span>.</span>",
+sloganText:"عمران — التميز الهندسي، الرؤية المعمارية.",
+
+projectsTag:"04 / مشاريعنا",
+projectsTitle:"أفكار تتحول إلى <span>واقع.</span>",
+p1:"العمارة الحديثة",
+pt1:"التصميم المعماري",
+p2:"التميز الهندسي",
+pt2:"التصميم الهندسي",
+p3:"مشاريع البناء",
+pt3:"البناء والإشراف",
+
+contactTag:"05 / اتصل بنا",
+contactTitle:"هل لديك مشروع<br><span>في ذهنك؟</span>",
+contactText:"دعنا نبني شيئاً مميزاً معاً.",
+phone:"الهاتف",
+email:"البريد الإلكتروني",
+whatsapp:"تواصل معنا عبر واتساب ↗",
+rights:"جميع الحقوق محفوظة.",
+getInTouch:"تواصل معنا ↗"
+},
+
+ku: {
+home:"سەرەکی",
+aboutNav:"دەربارەمان",
+servicesNav:"خزمەتگوزارییەکان",
+visionNav:"بینین و ئەرک",
+projectsNav:"پڕۆژەکان",
+contactNav:"پەیوەندی",
+
+heroTag:"ئەندازیاری • تەلارسازی • ڕاوێژکاری",
+heroTitle:"ئێمە داهاتوو<br><span>دروست دەکەین.</span>",
+heroText:"باشترین ئەندازیاری. بینینی تەلارسازی. کوالێتییەکی بەردەوام.",
+heroButton:"زیاتر دەربارەی عمران ↗",
+
+aboutTag:"01 / پێشەکی",
+aboutTitle:"نووسینگەی ڕاوێژکاری<br><span>عمران.</span>",
+aboutText:"نووسینگەی ڕاوێژکاری عمران نووسینگەیەکی ئەندازیاری و تەلارسازییە کە پسپۆڕە لە پێشکەشکردنی خزمەتگوزارییە ئەندازیاری و تەلارسازییە گشتگیرەکان، چاودێریکردنی پڕۆژەکان، پەرەپێدانی دیزاین و چارەسەری تەکنیکی بەپێی ستانداردە ئەندازیارییە نوێیەکان.<br><br>ئامانجی نووسینگەکەمان پێشکەشکردنی خزمەتگوزارییەکی یەکگرتووە کە داهێنانی تەلارسازی، وردیی ئەندازیاری و کوالێتیی جێبەجێکردن کۆدەکاتەوە، لەگەڵ گرنگیدان بە ڕەزامەندی کڕیار و گۆڕینی بیرۆکەکانیان بۆ چارەسەری کرداری و پیشەیی.",
+
+approach:"شێوازی کارکردنمان",
+approachText:"داهێنان، وردی و کوالێتی لە هەموو پڕۆژەیەکدا.",
+location:"شوێنی ئێمە",
+locationText:"هەولێر – هەرێمی کوردستان – عێراق.",
+
+servicesTag:"02 / خزمەتگوزارییەکانمان",
+servicesTitle:"شارەزایی تەواو.<br><span>چارەسەری پیشەیی.</span>",
+
+s1:"دیزاینی تەلارسازی",
+sd1:"دیزاینکردنی بینای نیشتەجێبوون، بازرگانی و کارگێڕی بە چارەسەری تەلارسازیی داهێنەرانە و کرداری.",
+s2:"دیزاینی پێکهاتەیی",
+sd2:"ئامادەکردنی نەخشە پێکهاتەییەکان، هەژمارە ئەندازیارییەکان و پلانە تەکنیکییەکان بۆ دڵنیابوون لە سەلامەتی و جێگیری.",
+s3:"دیزاینی کارەبا و میکانیک",
+sd3:"پێشکەشکردنی سیستەم و چارەسەری ئەندازیاریی یەکگرتووی کارەبا و میکانیک.",
+s4:"چاودێری ئەندازیاری",
+sd4:"چاودێریکردنی جێبەجێکردنی پڕۆژەکان و دڵنیابوون لە کوالێتیی بیناسازی و ستانداردە ئەندازیارییەکان.",
+s5:"بەڕێوەبردنی پڕۆژەکان",
+sd5:"پلان دانان، ڕێکخستن و چاودێریکردنی هەموو قۆناغەکانی گەشەپێدانی پڕۆژەکان.",
+s6:"ڕاوێژکاری ئەندازیاری",
+sd6:"پێشکەشکردنی ڕاوێژی تەکنیکی و چارەسەری ئەندازیاریی پسپۆڕانە.",
+s7:"دیزاینی ناوەوە و دەرەوە",
+sd7:"پەرەپێدانی شوێنی ناوەوەی مۆدێرن، ڕووکارە تەلارسازییەکان و چارەسەری جوانکاری.",
+
+visionTag:"03 / بینین و ئەرکمان",
+visionTitle:"بینینمان <span>.</span>",
+visionText:"بوون بە یەکێک لە نووسینگە ڕاوێژکارییە ئەندازیارییە پێشەنگەکان لە هەرێمی کوردستان و عێراق، بە پێشکەشکردنی دیزاینی نوێ و خزمەتگوزاریی ئەندازیاریی گشتگیر کە لەگەڵ ستانداردە نێودەوڵەتییەکان بگونجێت.",
+
+missionTitle:"ئەرکمان <span>.</span>",
+missionText:"گۆڕینی بیرۆکەکانی کڕیارەکانمان بۆ ڕاستی، لە ڕێگەی پڕۆژەیەکەوە کە جوانیی تەلارسازی، بەردەوامی، سەلامەتی و باشترین ئەندازیاری کۆدەکاتەوە.",
+
+sloganTitle:"دروشمان <span>.</span>",
+sloganText:"عمران — باشترین ئەندازیاری، بینینی تەلارسازی.",
+
+projectsTag:"04 / پڕۆژەکانمان",
+projectsTitle:"بیرۆکەکان دەبنە <span>ڕاستی.</span>",
+p1:"تەلارسازیی مۆدێرن",
+pt1:"دیزاینی تەلارسازی",
+p2:"باشترین ئەندازیاری",
+pt2:"دیزاینی ئەندازیاری",
+p3:"پڕۆژەکانی بیناسازی",
+pt3:"بیناسازی و چاودێری",
+
+contactTag:"05 / پەیوەندیمان پێوە بکە",
+contactTitle:"پڕۆژەیەکت<br><span>لە بیرە؟</span>",
+contactText:"با پێکەوە شتێکی گرنگ دروست بکەین.",
+phone:"تەلەفۆن",
+email:"ئیمەیڵ",
+whatsapp:"پەیوەندیمان پێوە بکە لە واتساپ ↗",
+rights:"هەموو مافەکان پارێزراون.",
+getInTouch:"پەیوەندیمان پێوە بکە ↗"
+}
+
+};
+
+function changeLanguage(lang) {
+
+    const t = translations[lang];
+
+    if (!t) return;
+
+    document.documentElement.lang = lang;
+    document.documentElement.dir = lang === "en" ? "ltr" : "rtl";
+
+    document.querySelectorAll("[data-i]").forEach(element => {
+        const key = element.dataset.i;
+
+        if (t[key] !== undefined) {
+            element.innerHTML = t[key];
+        }
+    });
+
+    document.querySelectorAll(".lang-btn").forEach(button => {
+        button.classList.toggle("active", button.dataset.lang === lang);
+    });
+
+    localStorage.setItem("amran-language", lang);
+}
+
+// Language buttons
+
+document.querySelectorAll(".lang-btn").forEach(button => {
+    button.addEventListener("click", () => {
+        changeLanguage(button.dataset.lang);
+    });
+});
+
+// Mobile menu
+
+const menu = document.getElementById("menu");
+const nav = document.getElementById("nav");
+
+if (menu && nav) {
+
+    menu.addEventListener("click", () => {
+
+        const isOpen = nav.classList.toggle("active");
+
+        menu.setAttribute("aria-expanded", isOpen);
+
+    });
+
+    nav.querySelectorAll("a").forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            nav.classList.remove("active");
+            menu.setAttribute("aria-expanded", "false");
+
+        });
+
+    });
+
+}
+
+// Automatic year
+
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Remember language
+
+const savedLanguage = localStorage.getItem("amran-language") || "en";
+
+changeLanguage(savedLanguage);
+
+</script>
 
 </body>
 </html>
