@@ -576,7 +576,6 @@ html[dir="rtl"] footer {
 .logo {
     display: flex;
     align-items: center;
-    text-decoration: none;
 }
 
 .logo img {
@@ -587,12 +586,10 @@ html[dir="rtl"] footer {
     display: block;
 }
 
-/* Footer logo */
 footer .logo img {
     height: 55px;
 }
 
-/* Mobile */
 @media (max-width: 768px) {
     .logo img {
         height: 48px;
