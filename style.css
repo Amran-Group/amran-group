@@ -573,3 +573,33 @@ html[dir="rtl"] footer {
         font-size: 39px;
     }
 }
+.logo {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.logo img {
+    height: 65px;
+    width: auto;
+    max-width: 190px;
+    object-fit: contain;
+    display: block;
+}
+
+/* Footer logo */
+footer .logo img {
+    height: 55px;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .logo img {
+        height: 48px;
+        max-width: 145px;
+    }
+
+    footer .logo img {
+        height: 45px;
+    }
+}
